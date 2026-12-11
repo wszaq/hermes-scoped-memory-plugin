@@ -1,0 +1,6 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+.venv/
+scoped_mem0.json

@@ -1,0 +1,33 @@
+{
+  "mode": "oss",
+  "infer": false,
+  "save_nudge_every": 0,
+  "allowed_users": ["slack:UDEMO_MIRA", "slack:UDEMO_LEO"],
+  "oss": {
+    "vector_store": {
+      "provider": "pgvector",
+      "config": {
+        "host": "127.0.0.1",
+        "port": 5432,
+        "user": "scoped_example",
+        "password": "",
+        "dbname": "scoped_example",
+        "collection_name": "workshop_demo"
+      }
+    },
+    "embedder": {
+      "provider": "ollama",
+      "config": {
+        "model": "nomic-embed-text",
+        "ollama_base_url": "http://127.0.0.1:11434"
+      }
+    },
+    "llm": {
+      "provider": "ollama",
+      "config": {
+        "model": "qwen2.5:1.5b",
+        "ollama_base_url": "http://127.0.0.1:11434"
+      }
+    }
+  }
+}

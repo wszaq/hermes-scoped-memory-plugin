@@ -1,0 +1,8 @@
+name: scoped_mem0
+version: 0.3.0
+kind: exclusive
+description: Per-sender and per-profile memory for Hermes using Mem0 OSS.
+pip_dependencies:
+  - mem0ai==2.0.10
+  - psycopg2-binary==2.9.13
+  - ollama==0.6.3
